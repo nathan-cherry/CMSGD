@@ -1,0 +1,567 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotations>
+  <version>1.1</version>
+  <meta>
+    <project>
+      <name>CMSGD</name>
+      <labels>
+        <label>
+          <name>Open Water</name>
+          <color>#5b2192</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Beach</name>
+          <color>#01e59b</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Type</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Intermediate</default_value>
+              <values>Intermediate
+Disspative
+Reflective</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Nearshore</name>
+          <color>#ff007c</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Type</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Intermediate</default_value>
+              <values>Intermediate
+Dissipative
+Reflective</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Surf-zone</name>
+          <color>#a96cd3</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Whitecaps</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>true</default_value>
+              <values>true</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Rip Currents</name>
+          <color>#41b390</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Bars</name>
+          <color>#22e10e</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Breaker Zone</name>
+          <color>#1bdc26</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Whitecaps</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Waves</name>
+          <color>#6907eb</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>State</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Unbroken</default_value>
+              <values>Unbroken
+Breaking
+Broken</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Backshore</name>
+          <color>#93969e</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Foreshore</name>
+          <color>#e8d575</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Swash Zone</name>
+          <color>#5ab7f6</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Sediment</name>
+          <color>#49dd22</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Saturation</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Saturated</default_value>
+              <values>Saturated
+Partially Saturated
+Dry
+Mixed
+Null</values>
+            </attribute>
+            <attribute>
+              <name>Type</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Sand</default_value>
+              <values>Sand
+Cobble
+Pebbles
+Other
+Bedrock
+Boulder</values>
+            </attribute>
+            <attribute>
+              <name>Colour</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Light brown</default_value>
+              <values>Light brown
+Dark brown
+Beige
+Red
+Dark Beige
+Grey
+Other</values>
+            </attribute>
+            <attribute>
+              <name>Shape</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>Angular</default_value>
+              <values>Angular
+Sub-angular
+Rounded
+Sub-rounded
+Null
+Other</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Vegetation</name>
+          <color>#9020c0</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Type</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Grass</default_value>
+              <values>Grass
+Trees
+Sea Rocket
+Bushes
+Other
+Null</values>
+            </attribute>
+            <attribute>
+              <name>Colour</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Light Green</default_value>
+              <values>Light Green
+Dark Green
+Light Brown
+Dark Brown
+Other</values>
+            </attribute>
+            <attribute>
+              <name>Density</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Sparse</default_value>
+              <values>Sparse
+Dense
+Patchy</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Berm</name>
+          <color>#95d1bb</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Runnell</name>
+          <color>#b453a2</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Foredune</name>
+          <color>#8e3aef</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Shape</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Normal Distribution</default_value>
+              <values>Normal Distribution
+Left Skewed
+Right Skewed
+Bimodal
+Multimodal
+Other
+Null</values>
+            </attribute>
+            <attribute>
+              <name>Scarp</name>
+              <mutable>False</mutable>
+              <input_type>select</input_type>
+              <default_value>None</default_value>
+              <values>None
+Base
+Crest
+Mid-face</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Embrio Dune</name>
+          <color>#519a5e</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Overwash Channel</name>
+          <color>#e69eb4</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+        <label>
+          <name>Blowout</name>
+          <color>#b0ac90</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Shape</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Bowl</default_value>
+              <values>Bowl
+Parabolic
+Linear
+Triangular
+Irregular
+Other
+Null</values>
+            </attribute>
+            <attribute>
+              <name>Height</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Above Crest</default_value>
+              <values>Above Crest
+Below Crest
+Other
+Null</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Dune Crest</name>
+          <color>#418a7f</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Shape</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Linear</default_value>
+              <values>Linear
+Undulating
+Irregular
+Other
+Null</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Dune Base</name>
+          <color>#11cc90</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Scarp</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>false</default_value>
+              <values>false</values>
+            </attribute>
+            <attribute>
+              <name>Ramp</name>
+              <mutable>False</mutable>
+              <input_type>checkbox</input_type>
+              <default_value>true</default_value>
+              <values>true</values>
+            </attribute>
+            <attribute>
+              <name>Slope Gradient</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Medium</default_value>
+              <values>Low
+Medium
+High</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Dune Face</name>
+          <color>#046045</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Slope Gradient</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Medium</default_value>
+              <values>Low
+Medium
+High</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Wrack</name>
+          <color>#52a91e</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Colour</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Black</default_value>
+              <values>Black
+Dark Brown
+Dark Green
+Green
+Other</values>
+            </attribute>
+            <attribute>
+              <name>Composition</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Woody Debris</default_value>
+              <values>Woody Debris
+Algae
+Seaweed
+Garbage
+Other</values>
+            </attribute>
+            <attribute>
+              <name>Shape</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Linear</default_value>
+              <values>Linear
+Undulating
+Other
+Null</values>
+            </attribute>
+            <attribute>
+              <name>Density</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Dense</default_value>
+              <values>Dense
+Sparse</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Infrastructure</name>
+          <color>#a67bff</color>
+          <type>any</type>
+          <attributes>
+            <attribute>
+              <name>Type</name>
+              <mutable>False</mutable>
+              <input_type>radio</input_type>
+              <default_value>Boardwalk</default_value>
+              <values>Boardwalk
+Ramp
+Pathway
+Sign
+Railing
+Lifeguard Stand
+Safety Equipment
+Tower
+Building
+Other
+Fence</values>
+            </attribute>
+          </attributes>
+        </label>
+        <label>
+          <name>Tidal Flat</name>
+          <color>#2a7dd1</color>
+          <type>any</type>
+          <attributes>
+          </attributes>
+        </label>
+      </labels>
+    </project>
+    <dumped>2025-07-21 12:28:59.873896+00:00</dumped>
+  </meta>
+  <image id="27" name="21-10-15T17-07_a075b4_cGnNe0F.jpeg" subset="default" task_id="1495837" width="640" height="480">
+    <mask label="Nearshore" source="semi-auto" occluded="0" rle="55, 103, 98, 145, 58, 187, 18, 366, 2, 204, 4, 202, 7, 199, 12, 194, 19, 187, 24, 182, 32, 174, 38, 168, 43, 163, 50, 156, 54, 152, 59, 147, 65, 7, 3, 131, 76, 130, 77, 129, 81, 125, 86, 120, 93, 113, 98, 108, 107, 99, 115, 91, 121, 85, 127, 79, 135, 71, 141, 65, 150, 56, 157, 49, 165, 41, 172, 34, 180, 26, 186, 20, 192, 14, 200, 6" left="434" top="178" width="206" height="38" z_order="0" id="1">
+      <attribute name="Type">Intermediate</attribute>
+      <relationship with="13">Contains</relationship>
+      <relationship with="7">In front of</relationship>
+    </mask>
+    <mask label="Infrastructure" source="semi-auto" occluded="0" rle="2, 13, 149, 31, 133, 49, 115, 69, 95, 86, 78, 97, 68, 116, 48, 145, 20, 159, 5, 162, 3, 161, 3, 161, 4, 160, 4, 160, 4, 160, 5, 159, 6, 158, 6, 158, 6, 158, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 7, 157, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 6, 158, 5, 159, 5, 159, 6, 158, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159, 5, 159" left="476" top="390" width="164" height="90" z_order="0" id="2">
+      <attribute name="Type">Boardwalk</attribute>
+      <relationship with="8">In</relationship>
+      <relationship with="7">On</relationship>
+      <relationship with="14">In front of</relationship>
+    </mask>
+    <mask label="Vegetation" source="semi-auto" occluded="0" rle="0, 4, 226, 19, 211, 25, 10, 13, 182, 69, 4, 3, 3, 7, 144, 97, 133, 100, 130, 103, 127, 108, 7, 2, 113, 120, 110, 124, 106, 147, 7, 5, 71, 171, 59, 187, 43, 205, 25, 211, 19, 224, 6, 226, 5, 227, 12, 17, 10, 192, 42, 188, 46, 185, 49, 181, 54, 39, 27, 109, 62, 21, 49, 97, 143, 86, 152, 76, 160, 67, 173, 55, 181, 46, 203, 18, 2, 2, 18" left="0" top="148" width="230" height="30" z_order="0" id="3">
+      <attribute name="Type">Trees</attribute>
+      <attribute name="Colour">Dark Green</attribute>
+      <attribute name="Density">Dense</attribute>
+      <relationship with="14">Behind</relationship>
+    </mask>
+    <mask label="Vegetation" source="semi-auto" occluded="0" rle="340, 17, 443, 24, 435, 29, 429, 35, 417, 1, 3, 43, 392, 2, 6, 64, 386, 79, 378, 87, 370, 96, 358, 121, 340, 125, 336, 126, 331, 133, 326, 138, 321, 142, 317, 146, 309, 154, 57, 7, 4, 1, 7, 15, 207, 3, 1, 162, 53, 40, 200, 170, 52, 43, 53, 2, 1, 12, 120, 1, 3, 176, 51, 55, 32, 3, 2, 39, 98, 184, 49, 70, 3, 2, 2, 3, 3, 57, 86, 189, 47, 149, 76, 190, 47, 153, 68, 196, 45, 160, 60, 198, 44, 166, 53, 202, 41, 170, 45, 207, 40, 181, 24, 219, 38, 425, 37, 21, 1, 3, 4, 396, 37, 426, 36, 427, 35, 20, 2, 406, 34, 429, 33, 430, 32, 431, 31, 432, 30, 433, 29, 432, 30, 423, 39, 421, 41, 421, 41, 422, 40, 423, 39, 423, 39, 424, 38, 424, 38, 423, 39, 424, 38, 425, 37, 425, 37, 425, 37, 426, 36, 426, 36, 427, 35, 428, 34, 429, 33, 430, 33, 5, 1, 425, 32, 4, 1, 425, 30, 8, 1, 424, 29, 197, 4, 233, 29, 5, 1, 174, 1, 4, 1, 4, 1, 3, 19, 221, 27, 181, 1, 13, 25, 217, 25, 196, 27, 214, 26, 180, 1, 9, 1, 3, 32, 213, 24, 3, 3, 168, 1, 4, 1, 9, 1, 3, 8, 1, 14, 1, 9, 2, 3, 2, 3, 18, 1, 185, 23, 3, 3, 182, 1, 2, 47, 15, 1, 185, 24, 3, 2, 153, 2, 14, 2, 3, 1, 8, 49, 1, 2, 7, 5, 1, 3, 103, 2, 78, 21, 3, 4, 152, 2, 2, 2, 13, 2, 8, 3, 1, 53, 2, 13, 9, 1, 89, 8, 75, 20, 3, 4, 152, 2, 2, 2, 13, 2, 3, 2, 3, 3, 1, 54, 1, 14, 2, 3, 1, 8, 83, 10, 76, 18, 4, 4, 153, 1, 18, 3, 2, 59, 2, 32, 79, 12, 76, 18, 2, 5, 176, 95, 78, 13, 76, 26, 4, 1, 144, 1, 4, 1, 8, 3, 7, 3, 2, 2, 3, 2, 3, 58, 1, 23, 3, 2, 72, 15, 77, 24, 2, 2, 149, 1, 8, 3, 7, 3, 1, 3, 3, 2, 3, 97, 62, 16, 77, 29, 144, 2, 3, 2, 5, 5, 7, 3, 2, 3, 2, 103, 58, 18, 76, 30, 144, 7, 4, 5, 6, 5, 1, 112, 53, 19, 77, 31, 3, 2, 134, 1, 3, 7, 3, 3, 7, 7, 2, 113, 49, 21, 77, 30, 3, 2, 134, 1, 3, 8, 1, 5, 6, 4, 5, 115, 47, 22, 76, 29, 7, 1, 135, 16, 7, 3, 4, 117, 45, 23, 76, 30, 2, 2, 138, 13, 7, 7, 2, 120, 41, 25, 76, 29, 2, 2, 134, 1, 3, 13, 2, 2, 3, 8, 1, 124, 18, 1, 8, 3, 3, 1, 2, 28, 74, 32, 139, 155, 15, 5, 4, 45, 68, 30, 2, 3, 134, 157, 2, 8, 1, 58, 7, 2, 58, 36, 134, 234, 59, 36, 3, 3, 8, 1, 9, 2, 8, 2, 8, 1, 84, 1, 3, 234, 60, 42, 17, 4, 6, 5, 94, 236, 6, 3, 4, 11, 34, 43, 6, 4, 5, 20, 2, 2, 87, 245, 3, 7, 1, 3, 3, 1, 30, 46, 1, 9, 1, 29, 2, 3, 18, 1, 3, 2, 4, 1, 9, 1, 8, 3, 28, 1, 3, 3, 1, 236, 6, 3, 41, 94, 4, 1, 4, 1, 3, 3, 2, 3, 2, 7, 3, 2, 4, 1, 3, 3, 28, 1, 3, 3, 1, 236, 7, 2, 41, 103, 4, 26, 1, 8, 32, 238, 7, 3, 12, 3, 24, 144, 5, 4, 7, 2, 9, 242, 8, 1, 13, 3, 24, 146, 1, 9, 1, 8, 3, 3, 1, 4, 1, 237, 20, 5, 24, 165, 2, 247, 20, 4, 1, 7, 16, 416, 4, 1, 13, 3, 2, 4, 1, 3, 14, 423, 39, 423, 40, 422, 39, 423, 33, 2, 3, 424, 32, 431, 29, 433, 31, 431, 32, 436, 28, 436, 28, 435, 28, 434, 28, 439, 24, 438, 24, 439, 24, 441, 21, 442, 21, 441, 22, 440, 22, 441, 21, 444, 18, 445, 17, 445, 17, 452, 9, 458, 3, 2" left="0" top="152" width="462" height="120" z_order="0" id="4">
+      <attribute name="Type">Grass</attribute>
+      <attribute name="Colour">Light Green</attribute>
+      <attribute name="Density">Dense</attribute>
+      <relationship with="14">Builds</relationship>
+      <relationship with="10">On</relationship>
+      <relationship with="14">On</relationship>
+      <relationship with="14">Stabilizes</relationship>
+    </mask>
+    <mask label="Vegetation" source="semi-auto" occluded="0" rle="107, 6, 245, 9, 10, 3, 230, 12, 5, 9, 225, 31, 221, 31, 221, 31, 221, 31, 211, 1, 10, 30, 210, 2, 9, 15, 2, 15, 209, 3, 8, 15, 1, 16, 28, 1, 181, 2, 8, 32, 28, 1, 181, 1, 8, 33, 28, 1, 181, 1, 9, 33, 27, 2, 28, 1, 151, 1, 10, 32, 27, 1, 155, 4, 21, 2, 12, 30, 182, 5, 21, 2, 13, 29, 182, 5, 38, 11, 1, 15, 57, 1, 124, 5, 39, 10, 1, 16, 56, 1, 124, 5, 40, 4, 2, 3, 4, 13, 180, 5, 42, 3, 3, 1, 7, 7, 2, 1, 57, 1, 123, 4, 43, 2, 13, 7, 58, 3, 122, 5, 58, 4, 55, 10, 122, 3, 115, 12, 121, 3, 115, 14, 14, 2, 103, 4, 114, 16, 4, 1, 7, 4, 102, 5, 113, 16, 13, 4, 101, 5, 113, 17, 13, 3, 102, 3, 113, 19, 1, 1, 5, 2, 1, 8, 99, 1, 115, 23, 3, 1, 3, 7, 215, 19, 3, 2, 8, 3, 217, 24, 7, 4, 102, 1, 114, 25, 5, 7, 3, 2, 91, 8, 110, 25, 6, 8, 2, 2, 88, 11, 110, 23, 8, 6, 1, 2, 22, 4, 64, 13, 109, 24, 7, 10, 19, 8, 60, 15, 109, 24, 7, 13, 8, 1, 2, 4, 1, 9, 57, 18, 104, 28, 37, 5, 49, 3, 7, 19, 1, 3, 97, 30, 41, 1, 49, 4, 7, 24, 94, 33, 89, 8, 2, 29, 91, 33, 18, 2, 17, 2, 49, 11, 3, 27, 90, 33, 18, 2, 18, 1, 49, 11, 3, 27, 3, 1, 19, 2, 3, 1, 60, 34, 18, 3, 68, 11, 3, 27, 19, 2, 4, 3, 60, 34, 17, 7, 4, 5, 5, 2, 49, 49, 10, 4, 2, 4, 57, 38, 17, 3, 68, 50, 3, 3, 3, 10, 55, 39, 88, 52, 1, 17, 54, 40, 89, 70, 52, 42, 87, 71, 51, 43, 86, 72, 51, 43, 85, 73, 50, 45, 84, 75, 47, 46, 84, 74, 47, 47, 85, 73, 46, 48, 84, 75, 45, 49, 82, 77, 40, 54, 82, 75, 41, 54, 82, 75, 41, 55, 81, 76, 39, 57, 81, 77, 40, 55, 81, 77, 44, 50, 82, 76, 45, 49, 82, 78, 43, 50, 81, 80, 44, 47, 81, 80, 46, 44, 82, 81, 45, 45, 81, 83, 2, 4, 37, 45, 81, 89, 43, 38, 83, 93, 45, 16, 5, 4, 88, 95, 45, 10, 102, 96, 44, 3, 2, 2, 104, 99, 153, 100, 152, 101, 40, 2, 109, 101, 151, 102, 150, 103, 118, 6, 26, 103, 117, 6, 25, 106, 114, 7, 4, 1, 19, 111, 109, 10, 1, 2, 19, 111, 107, 15, 18, 112, 106, 17, 16, 113, 104, 19, 7, 4, 1, 89, 1, 4, 1, 19, 1, 3, 101, 21, 7, 93, 10, 3, 2, 14, 101, 22, 7, 92, 20, 9, 101, 23, 6, 93, 22, 5, 1, 3, 98, 25, 4, 29, 4, 61, 24, 1, 3, 3, 98, 24, 5, 28, 7, 59, 130, 24, 2, 30, 8, 57, 132, 58, 1, 2, 3, 56, 132, 62, 7, 50, 134, 59, 11, 48, 135, 58, 12, 47, 135, 60, 14, 27, 2, 14, 136, 59, 16, 24, 6, 10, 139, 55, 21, 21, 10, 4, 144, 47, 27, 20, 160, 33, 7, 2, 32, 17, 166, 28, 45, 13, 169, 25, 48, 8, 173, 22, 231, 21, 233, 18, 234, 18, 234, 19, 233, 19, 233, 18, 235, 17, 235, 17, 236, 16, 236, 16, 237, 15, 238, 14, 239, 10, 244, 8, 247, 4, 213" left="216" top="241" width="252" height="116" z_order="0" id="5">
+      <attribute name="Type">Grass</attribute>
+      <attribute name="Colour">Light Green</attribute>
+      <attribute name="Density">Patchy</attribute>
+      <relationship with="14">Builds</relationship>
+      <relationship with="14">On</relationship>
+      <relationship with="14">Stabilizes</relationship>
+      <relationship with="6">Traps</relationship>
+      <relationship with="11">On</relationship>
+    </mask>
+    <mask label="Sediment" source="semi-auto" occluded="0" rle="441, 2, 636, 14, 625, 20, 619, 26, 613, 33, 605, 38, 599, 53, 586, 59, 580, 64, 576, 70, 570, 72, 568, 74, 566, 91, 549, 96, 544, 104, 537, 109, 531, 115, 525, 121, 520, 126, 514, 132, 509, 141, 500, 147, 496, 152, 491, 156, 484, 161, 480, 167, 473, 173, 468, 180, 461, 185, 458, 186, 457, 192, 449, 191, 449, 191, 450, 190, 450, 190, 451, 189, 452, 188, 454, 186, 455, 185, 456, 184, 457, 183, 458, 182, 459, 181, 459, 181, 459, 181, 460, 180, 461, 179, 461, 179, 461, 179, 461, 179, 461, 179, 462, 178, 366, 4, 94, 176, 230, 7, 128, 6, 94, 175, 224, 16, 33, 1, 89, 8, 92, 177, 223, 19, 29, 5, 86, 9, 92, 177, 221, 2, 1, 24, 8, 1, 3, 2, 3, 3, 1, 8, 84, 11, 92, 176, 220, 58, 82, 11, 92, 177, 218, 61, 79, 13, 92, 177, 192, 9, 10, 69, 78, 12, 94, 176, 188, 92, 78, 11, 96, 175, 187, 93, 77, 13, 95, 175, 35, 5, 146, 94, 76, 14, 95, 175, 30, 28, 73, 1, 53, 96, 75, 13, 96, 175, 26, 37, 3, 1, 9, 1, 38, 28, 2, 2, 38, 96, 75, 13, 96, 175, 25, 45, 3, 6, 16, 63, 25, 98, 75, 14, 95, 175, 23, 57, 8, 2, 2, 68, 21, 100, 11, 4, 21, 3, 35, 15, 95, 175, 21, 142, 16, 102, 10, 13, 11, 6, 33, 17, 94, 175, 20, 150, 3, 108, 10, 16, 7, 10, 28, 20, 93, 175, 20, 261, 9, 19, 4, 13, 26, 22, 91, 175, 20, 261, 9, 20, 2, 17, 7, 4, 11, 25, 89, 175, 20, 261, 9, 40, 5, 8, 7, 28, 87, 175, 20, 261, 9, 41, 3, 12, 4, 29, 86, 175, 19, 262, 9, 90, 18, 1, 66, 175, 19, 262, 8, 91, 89, 173, 17, 262, 8, 94, 87, 175, 13, 263, 8, 100, 80, 179, 9, 265, 7, 92, 1, 8, 8, 1, 70, 181, 6, 266, 7, 90, 1, 2, 2, 6, 5, 3, 71, 182, 4, 267, 7, 84, 2, 2, 7, 9, 1, 4, 71, 454, 4, 85, 11, 16, 70, 544, 10, 12, 75, 550, 4, 7, 79, 550, 4, 7, 80, 549, 3, 8, 80, 550, 1, 9, 80, 560, 80, 560, 80, 559, 82, 557, 84, 220, 6, 323, 92, 218, 7, 323, 92, 218, 7, 322, 93, 218, 7, 323, 93, 217, 7, 323, 93, 217, 7, 323, 93, 217, 7, 323, 93, 218, 7, 322, 93, 218, 7, 321, 95, 217, 7, 321, 95, 217, 7, 321, 94, 218, 7, 320, 95, 218, 7, 320, 95, 219, 6, 320, 95, 219, 6, 319, 96, 220, 4, 318, 78, 7, 12, 452, 5, 86, 77, 10, 8, 454, 6, 84, 77, 13, 4, 455, 8, 84, 77, 471, 8, 84, 59, 6, 12, 471, 8, 83, 60, 10, 6, 473, 8, 84, 59, 583, 56, 585, 55, 585, 55, 586, 54, 587, 53, 590, 50, 594, 46, 596, 44, 492, 7, 98, 42, 494, 3, 103, 38, 604, 34, 498, 1, 109, 23, 1, 3, 3, 1, 494, 1, 4, 2, 3, 1, 106, 15, 3, 1, 622, 3, 1164, 5, 635, 6, 635, 4, 637, 2, 671, 1, 4, 1, 1818, 3, 91, 9, 533, 8, 90, 10, 1, 2, 528, 10, 89, 13, 526, 13, 88, 13, 524, 16, 87, 13, 524, 13, 1, 2, 87, 14, 523, 15, 88, 14, 524, 15, 87, 14, 525, 15, 13, 1, 612, 14, 10, 10, 606, 13, 10, 12, 605, 13, 9, 13, 606, 13, 7, 14, 607, 11, 7, 17, 613, 1, 9, 17, 623, 16, 625, 14, 626, 14, 625, 15, 625, 14, 626, 14, 626, 14, 626, 13, 629, 10, 631, 8, 633, 7, 633, 6, 635, 4, 636, 4, 636, 4, 637, 3, 638, 1, 22627, 21, 618, 39, 601, 56, 1, 3, 579, 84, 2, 5, 549, 104, 536, 129, 2, 2, 507, 147, 1, 3, 3, 1, 486, 161, 2, 2, 475, 165, 475, 165, 476, 164, 476, 164, 476, 164, 477, 163, 478, 162, 478, 162, 479, 161, 479, 161, 480, 160, 480, 160, 480, 160, 480, 160, 480, 160, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 481, 159, 480, 160, 480, 160, 480, 160, 480, 160, 480, 160, 480, 160, 480, 160, 480, 160, 480, 160, 479, 161" left="0" top="188" width="640" height="292" z_order="0" id="6">
+      <attribute name="Type">Sand</attribute>
+      <attribute name="Colour">Light brown</attribute>
+      <attribute name="Shape">Angular</attribute>
+      <attribute name="Saturation">Dry</attribute>
+      <relationship with="8">Builds</relationship>
+      <relationship with="14">Builds</relationship>
+      <relationship with="7">In</relationship>
+      <relationship with="14">In</relationship>
+      <relationship with="4">Trapped by</relationship>
+      <relationship with="5">Trapped by</relationship>
+      <relationship with="8">In</relationship>
+      <relationship with="9">In</relationship>
+    </mask>
+    <mask label="Beach" source="semi-auto" occluded="0" rle="10, 12, 200, 17, 195, 21, 190, 27, 185, 33, 177, 37, 174, 49, 158, 61, 150, 67, 145, 71, 141, 73, 139, 76, 137, 77, 4, 9, 122, 93, 119, 101, 112, 110, 102, 114, 99, 119, 93, 125, 88, 131, 82, 136, 77, 142, 71, 150, 63, 158, 55, 162, 52, 165, 48, 171, 42, 177, 37, 180, 34, 185, 28, 194, 19, 193, 20, 192, 22, 190, 23, 189, 23, 189, 25, 187, 26, 186, 27, 185, 27, 185, 28, 184, 29, 183, 29, 183, 30, 182, 31, 181, 32, 180, 33, 179, 33, 179, 33, 179, 34, 178, 35, 177, 35, 177, 37, 175, 37, 175, 37, 175, 37, 175, 37, 175, 37, 175, 37, 175, 38, 174, 38, 174, 38, 174, 38, 174, 38, 174, 38, 174, 38, 174, 38, 174, 38, 174, 38, 174, 39, 173, 40, 172, 41, 171, 41, 171, 42, 170, 42, 170, 42, 170, 42, 170, 43, 169, 44, 168, 45, 167, 46, 166, 46, 166, 47, 165, 47, 165, 48, 164, 48, 164, 49, 163, 50, 162, 50, 162, 48, 164, 48, 164, 48, 164, 48, 164, 49, 163, 49, 163, 50, 162, 50, 2, 2, 158, 50, 2, 2, 158, 54, 158, 54, 158, 55, 157, 57, 155, 58, 154, 59, 153, 60, 152, 60, 152, 61, 151, 61, 151, 62, 150, 64, 148, 65, 147, 65, 147, 66, 146, 66, 146, 66, 146, 66, 146, 68, 144, 68, 144, 69, 143, 68, 144, 67, 145, 68, 144, 69, 4, 1, 138, 70, 2, 3, 137, 75, 137, 76, 136, 76, 136, 76, 136, 76, 136, 76, 136, 79, 133, 81, 1, 2, 128, 84, 128, 85, 127, 84, 128, 83, 129, 83, 129, 84, 128, 85, 127, 86, 126, 87, 125, 88, 124, 92, 120, 94, 118, 94, 118, 95, 117, 96, 116, 97, 115, 97, 115, 100, 112, 102, 110, 101, 111, 90, 1, 11, 110, 104, 108, 105, 107, 105, 107, 105, 107, 105, 107, 105, 107, 105, 8, 1, 98, 106, 6, 3, 97, 110, 1, 4, 97, 119, 93, 121, 91, 120, 92, 119, 93, 119, 93, 119, 93, 122, 90, 123, 89, 124, 88, 123, 89, 99, 2, 14, 97, 95, 7, 8, 1, 3, 98, 96, 6, 7, 3, 2, 98, 98, 3, 13, 98, 114, 98, 115, 23, 2, 72, 115, 23, 3, 71, 115, 97, 114, 98, 115, 97, 115, 97, 116, 96, 116, 96, 116, 96, 117, 95, 120, 13, 1, 78, 120, 12, 8, 33, 8, 31, 119, 13, 8, 33, 8, 31, 121, 11, 9, 32, 8, 31, 122, 11, 8, 33, 7, 31, 123, 10, 8, 33, 7, 31, 124, 8, 9, 36, 4, 31, 124, 88, 124, 88, 123, 89, 118, 1, 4, 89, 122, 90, 123, 89, 125, 87, 132, 80, 149, 63, 155, 1, 8, 48, 183, 29, 202, 10, 207, 5" left="428" top="188" width="212" height="207" z_order="0" id="7">
+      <attribute name="Type">Intermediate</attribute>
+      <relationship with="1">Behind</relationship>
+      <relationship with="8">Contains</relationship>
+      <relationship with="9">Contains</relationship>
+      <relationship with="6">Contains</relationship>
+      <relationship with="14">In front of</relationship>
+    </mask>
+    <mask label="Backshore" source="semi-auto" occluded="0" rle="10, 9, 201, 13, 198, 19, 191, 25, 185, 30, 180, 35, 174, 48, 160, 56, 154, 62, 149, 67, 144, 72, 139, 75, 137, 76, 135, 90, 122, 93, 118, 99, 112, 102, 110, 106, 106, 111, 101, 113, 99, 118, 94, 125, 88, 127, 85, 133, 79, 135, 77, 143, 70, 143, 69, 148, 65, 147, 65, 149, 63, 152, 60, 154, 58, 154, 58, 154, 58, 154, 58, 166, 47, 166, 45, 166, 46, 170, 41, 170, 1, 8, 33, 169, 1, 9, 33, 182, 30, 181, 31, 180, 32, 179, 32, 179, 32, 179, 33, 178, 34, 177, 34, 177, 35, 176, 36, 175, 36, 175, 36, 175, 36, 175, 36, 175, 36, 175, 37, 174, 37, 174, 37, 174, 37, 174, 37, 174, 37, 174, 37, 174, 38, 173, 37, 174, 37, 174, 37, 174, 38, 173, 39, 172, 40, 171, 40, 171, 41, 170, 41, 170, 41, 170, 41, 170, 42, 169, 42, 169, 44, 167, 44, 167, 45, 166, 46, 165, 46, 165, 46, 165, 47, 164, 47, 164, 47, 164, 48, 163, 47, 164, 47, 164, 47, 164, 47, 164, 47, 164, 48, 163, 49, 162, 49, 162, 49, 2, 2, 158, 54, 157, 55, 156, 56, 155, 57, 154, 58, 153, 59, 152, 60, 151, 61, 150, 61, 150, 62, 149, 63, 148, 64, 147, 65, 146, 66, 145, 67, 144, 67, 144, 67, 144, 68, 143, 69, 142, 69, 142, 73, 138, 73, 138, 74, 137, 75, 136, 76, 135, 78, 133, 79, 132, 80, 131, 80, 131, 81, 130, 82, 129, 83, 128, 84, 127, 85, 126, 86, 125, 87, 124, 87, 124, 86, 125, 87, 124, 88, 123, 90, 121, 91, 120, 92, 119, 94, 117, 96, 115, 97, 114, 98, 113, 100, 111, 101, 110, 102, 109, 103, 108, 103, 108, 103, 108, 103, 108, 104, 107, 105, 106, 105, 106, 106, 105, 107, 104, 107, 104, 108, 4, 1, 98, 108, 3, 3, 97, 115, 96, 117, 94, 120, 91, 121, 90, 120, 91, 120, 91, 121, 90, 122, 89, 122, 89, 124, 87, 124, 87, 124, 87, 118, 93, 115, 96, 115, 96, 115, 96, 116, 95, 117, 94, 117, 20, 3, 71, 118, 93, 118, 93, 118, 93, 119, 92, 120, 91, 121, 90, 122, 89, 123, 88, 124, 7, 8, 72, 126, 4, 10, 71, 126, 4, 10, 32, 8, 31, 127, 3, 11, 31, 8, 31, 141, 31, 8, 31, 141, 31, 8, 31, 141, 31, 9, 30, 140, 71, 129, 82, 129, 82, 130, 81, 130, 81, 130, 81, 131, 80, 133, 78, 144, 67, 152, 5, 1, 53, 172, 39, 192, 1, 2, 16, 202, 9" left="429" top="189" width="211" height="206" z_order="0" id="8">
+      <relationship with="9">Behind</relationship>
+      <relationship with="7">In</relationship>
+      <relationship with="12">In front of</relationship>
+      <relationship with="14">In front of</relationship>
+    </mask>
+    <mask label="Foreshore" source="semi-auto" occluded="0" rle="0, 4, 1, 8, 181, 21, 174, 20, 175, 23, 171, 1, 4, 27, 3, 1, 165, 30, 165, 36, 7, 2, 153, 2, 2, 38, 156, 2, 2, 36, 156, 1, 4, 34, 166, 29, 168, 4, 1, 29, 2, 1, 164, 31, 163, 37, 160, 39, 155, 49, 144, 54, 142, 59, 137, 4, 1, 57, 143, 11, 2, 48, 153, 3, 1, 41, 156, 42, 160, 44, 150, 53, 152, 47, 152, 47, 151, 49, 151, 47, 156, 37, 160, 33, 161, 1, 4, 27, 169, 24, 177, 16, 183, 10, 190, 3" left="447" top="188" width="193" height="35" z_order="0" id="9">
+      <relationship with="1">Behind</relationship>
+      <relationship with="7">In</relationship>
+      <relationship with="8">In front of</relationship>
+    </mask>
+    <mask label="Dune Crest" source="semi-auto" occluded="0" rle="343, 10, 410, 22, 400, 28, 394, 33, 389, 38, 373, 54, 351, 78, 342, 85, 335, 94, 327, 111, 311, 121, 301, 124, 297, 129, 294, 133, 287, 140, 21, 11, 19, 5, 225, 145, 20, 42, 212, 153, 18, 46, 199, 163, 17, 51, 49, 11, 123, 175, 16, 55, 35, 38, 102, 180, 15, 71, 4, 61, 90, 186, 13, 146, 78, 190, 11, 154, 66, 195, 10, 166, 15, 1, 9, 6, 22, 197, 9, 172, 4, 1, 3, 2, 3, 2, 3, 2, 3, 3, 12, 2, 2, 204, 7, 183, 2, 8, 2, 6, 4, 215, 5, 421, 4, 422, 3, 423, 2, 384, 5, 35, 1, 377, 13, 34, 1, 377, 13, 408, 3, 1, 14, 1, 3, 3, 1, 25, 1, 376, 24, 401, 26, 393, 41, 380, 49, 8, 2, 366, 59, 366, 59, 365, 60, 365, 60, 365, 60, 365, 60, 364, 61, 364, 61, 364, 61, 357, 68, 354, 71, 353, 72, 353, 72, 353, 72, 353, 72, 353, 72, 352, 73, 348, 77, 346, 79, 346, 79, 345, 80, 344, 81, 342, 83, 342, 83, 341, 84, 340, 85, 339, 1, 1, 84, 338, 2, 2, 83, 337, 88, 336, 89, 336, 89, 335, 90, 335, 90, 238, 1, 32, 1, 63, 90, 220, 20, 11, 2, 16, 22, 2, 1, 41, 90, 220, 20, 10, 6, 4, 40, 6, 1, 26, 92, 224, 6, 20, 7, 2, 52, 3, 6, 4, 101, 224, 6, 19, 176, 218, 22, 5, 180, 215, 26, 3, 181, 214, 6, 2, 19, 1, 183, 205, 220, 201, 224, 204, 221, 204, 221, 203, 231, 159, 7, 26, 234, 159, 9, 4, 6, 14, 233, 159, 20, 11, 236, 5, 2, 148, 25, 1, 246, 1, 8, 147, 284, 2, 2, 34, 1, 108, 293, 1, 33, 98, 339, 22, 9, 3, 1, 50, 342, 19, 21, 43, 351, 3, 37, 6, 1, 8, 4, 16, 410, 15, 412, 3, 8, 1, 251" left="0" top="152" width="425" height="95" z_order="0" id="10">
+      <attribute name="Shape">Linear</attribute>
+      <relationship with="11">Above</relationship>
+      <relationship with="12">Above</relationship>
+      <relationship with="14">Part of</relationship>
+      <relationship with="4">Contains</relationship>
+    </mask>
+    <mask label="Dune Face" source="manual" occluded="0" rle="376, 10, 473, 19, 465, 28, 455, 37, 446, 39, 444, 41, 443, 41, 442, 43, 440, 45, 439, 45, 438, 47, 436, 49, 435, 49, 434, 51, 432, 53, 431, 53, 430, 55, 428, 57, 426, 58, 425, 60, 423, 62, 421, 63, 420, 65, 418, 67, 416, 69, 414, 71, 412, 72, 411, 74, 409, 76, 407, 78, 405, 80, 403, 82, 401, 83, 400, 85, 398, 87, 396, 89, 394, 91, 393, 91, 392, 93, 390, 95, 383, 102, 377, 108, 371, 113, 365, 120, 359, 126, 353, 132, 346, 139, 340, 145, 333, 152, 327, 158, 321, 164, 308, 177, 295, 190, 281, 204, 268, 217, 255, 230, 242, 243, 229, 256, 216, 269, 203, 282, 190, 294, 177, 307, 165, 319, 153, 331, 141, 343, 129, 355, 28, 457, 26, 458, 26, 458, 26, 458, 26, 458, 26, 458, 26, 458, 26, 459, 25, 459, 25, 459, 25, 459, 25, 459, 25, 459, 25, 459, 25, 460, 24, 460, 24, 460, 24, 460, 24, 460, 24, 460, 24, 460, 24, 461, 23, 461, 23, 461, 23, 461, 23, 461, 23, 461, 23, 461, 23, 462, 22, 462, 22, 462, 22, 462, 22, 462, 22, 462, 22, 462, 22, 462, 22, 463, 21, 463, 21, 463, 21, 463, 21, 463, 21, 463, 21, 463, 21, 464, 20, 464, 20, 464, 20, 464, 20, 464, 20, 464, 20, 464, 20, 465, 19, 465, 19, 465, 19, 465, 19, 465, 19, 465, 19, 465, 19, 466, 18, 466, 18, 466, 18, 466, 18, 466, 18, 466, 18, 466, 18, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 467, 17, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 468, 16, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 469, 15, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 470, 14, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 471, 13, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 472, 12, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 473, 11, 474, 10, 475, 9, 475, 9, 476, 8, 477, 7, 477, 7, 478, 6, 479, 5, 479, 5, 480, 4, 481, 3, 481, 3, 482, 2, 482, 2, 483, 1, 12583, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 483, 1, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 482, 2, 480, 4" left="0" top="178" width="484" height="302" z_order="0" id="11">
+      <attribute name="Slope Gradient">Low</attribute>
+      <relationship with="12">Above</relationship>
+      <relationship with="10">Below</relationship>
+      <relationship with="14">Part of</relationship>
+      <relationship with="5">Contains</relationship>
+      <relationship with="4">Contains</relationship>
+    </mask>
+    <mask label="Dune Base" source="manual" occluded="0" rle="8, 5, 107, 10, 102, 14, 102, 15, 101, 16, 101, 15, 102, 15, 101, 15, 102, 15, 101, 16, 101, 15, 102, 15, 101, 16, 101, 17, 100, 17, 99, 18, 99, 18, 99, 18, 98, 19, 98, 19, 97, 20, 97, 20, 97, 20, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 21, 96, 20, 98, 19, 98, 18, 99, 18, 99, 17, 100, 17, 100, 16, 101, 16, 101, 15, 102, 15, 102, 14, 103, 14, 104, 12, 104, 13, 103, 13, 103, 14, 102, 14, 102, 15, 101, 15, 101, 15, 101, 16, 100, 16, 101, 16, 100, 16, 100, 17, 99, 17, 99, 18, 98, 18, 98, 19, 97, 19, 97, 20, 96, 20, 97, 20, 96, 20, 96, 21, 95, 21, 95, 22, 94, 22, 94, 23, 93, 23, 93, 24, 92, 24, 93, 23, 93, 24, 92, 24, 92, 25, 91, 25, 91, 26, 90, 26, 90, 27, 89, 27, 89, 27, 90, 27, 89, 27, 89, 28, 88, 28, 88, 29, 87, 29, 87, 29, 87, 30, 86, 30, 86, 31, 85, 31, 86, 31, 85, 31, 85, 31, 85, 32, 84, 32, 84, 33, 83, 33, 83, 33, 83, 34, 82, 34, 83, 34, 82, 34, 82, 35, 81, 35, 81, 35, 81, 36, 80, 36, 80, 37, 79, 37, 79, 38, 79, 37, 79, 37, 79, 38, 78, 38, 78, 39, 77, 39, 77, 40, 76, 40, 76, 40, 76, 41, 76, 40, 76, 41, 75, 41, 75, 42, 74, 42, 74, 42, 74, 43, 73, 43, 73, 44, 72, 44, 73, 44, 72, 44, 72, 44, 72, 45, 71, 45, 71, 46, 70, 46, 70, 46, 70, 47, 69, 47, 70, 47, 69, 47, 69, 48, 68, 48, 68, 48, 68, 49, 67, 49, 67, 50, 66, 50, 66, 51, 66, 50, 66, 50, 66, 51, 65, 51, 65, 52, 64, 52, 64, 53, 63, 53, 63, 53, 63, 54, 63, 53, 63, 54, 62, 54, 62, 55, 61, 55, 61, 55, 61, 56, 60, 56, 60, 57, 59, 57, 60, 57, 59, 57, 59, 57, 59, 58, 58, 58, 58, 59, 57, 59, 57, 59, 57, 60, 56, 60, 57, 60, 56, 60, 56, 61, 55, 61, 55, 61, 55, 62, 54, 62, 54, 63, 53, 63, 53, 64, 53, 63, 85, 31, 117" left="420" top="190" width="116" height="200" z_order="0" id="12">
+      <attribute name="Scarp">true</attribute>
+      <attribute name="Ramp">false</attribute>
+      <attribute name="Slope Gradient">High</attribute>
+      <relationship with="8">Behind</relationship>
+      <relationship with="11">Below</relationship>
+      <relationship with="10">Below</relationship>
+      <relationship with="14">Part of</relationship>
+      <relationship with="7">Behind</relationship>
+    </mask>
+    <mask label="Open Water" source="semi-auto" occluded="0" rle="53, 108, 3, 1, 93, 149, 11, 18, 4, 1, 23, 368, 1, 207, 3, 205, 5, 203, 9, 199, 14, 194, 21, 187, 26, 182, 33, 175, 39, 169, 45, 163, 52, 156, 56, 152, 61, 147, 66, 10, 1, 131, 78, 130, 79, 129, 84, 124, 88, 120, 95, 113, 101, 107, 109, 99, 116, 92, 123, 85, 129, 79, 136, 72, 143, 65, 152, 56, 158, 50, 166, 42, 173, 35, 180, 28, 187, 21, 194, 14, 200, 8" left="432" top="178" width="208" height="38" z_order="0" id="13">
+      <relationship with="1">In</relationship>
+    </mask>
+    <mask label="Foredune" source="semi-auto" occluded="0" rle="339, 16, 509, 32, 493, 47, 478, 63, 462, 78, 452, 89, 440, 101, 429, 111, 419, 118, 412, 124, 407, 129, 402, 135, 397, 139, 392, 144, 387, 150, 155, 12, 215, 154, 130, 7, 11, 23, 206, 159, 129, 47, 196, 165, 127, 52, 53, 19, 116, 169, 126, 57, 36, 37, 106, 175, 124, 63, 17, 56, 96, 180, 123, 142, 87, 184, 122, 148, 77, 190, 120, 154, 67, 195, 119, 160, 58, 199, 118, 166, 48, 205, 116, 172, 38, 210, 115, 178, 29, 214, 114, 423, 112, 424, 111, 425, 110, 427, 108, 428, 107, 429, 106, 431, 104, 432, 103, 433, 102, 434, 101, 435, 100, 436, 99, 437, 98, 437, 98, 438, 97, 439, 96, 440, 95, 440, 95, 441, 94, 442, 93, 443, 92, 444, 91, 444, 91, 445, 90, 446, 89, 447, 88, 447, 88, 448, 87, 449, 86, 450, 85, 451, 84, 452, 83, 453, 82, 453, 82, 454, 81, 455, 80, 456, 79, 457, 78, 458, 77, 459, 76, 459, 76, 460, 75, 461, 74, 462, 73, 463, 72, 464, 71, 465, 70, 465, 70, 466, 69, 467, 68, 468, 67, 469, 66, 470, 65, 471, 64, 471, 64, 472, 63, 472, 63, 473, 62, 473, 62, 473, 62, 474, 61, 474, 61, 475, 60, 475, 60, 475, 60, 476, 59, 476, 59, 477, 58, 477, 58, 477, 58, 478, 57, 478, 57, 479, 56, 479, 56, 479, 56, 480, 55, 480, 55, 481, 54, 481, 54, 482, 53, 482, 53, 482, 53, 483, 52, 483, 52, 484, 51, 484, 51, 484, 51, 485, 50, 485, 50, 486, 49, 486, 49, 486, 49, 487, 48, 487, 48, 488, 47, 488, 47, 488, 47, 489, 46, 489, 46, 490, 45, 490, 45, 490, 45, 491, 44, 491, 44, 492, 43, 492, 43, 492, 43, 493, 42, 493, 42, 494, 41, 494, 41, 494, 41, 495, 40, 495, 40, 496, 39, 496, 39, 496, 39, 497, 38, 497, 38, 498, 37, 498, 37, 498, 37, 499, 36, 499, 36, 500, 35, 500, 35, 500, 35, 501, 34, 501, 34, 502, 33, 502, 33, 502, 33, 503, 32, 503, 32, 504, 31, 504, 31, 504, 31, 505, 30, 505, 30, 506, 29, 506, 29, 506, 29, 507, 28, 507, 28, 508, 27, 508, 27, 508, 27, 509, 26, 509, 26, 510, 25, 510, 25, 510, 25, 511, 24, 511, 24, 512, 23, 512, 23, 512, 23, 513, 22, 513, 22, 514, 21, 514, 21, 515, 20, 515, 20, 515, 20, 516, 19, 516, 19, 517, 18, 517, 18, 517, 18, 518, 17, 518, 17, 519, 16, 519, 16, 519, 16, 520, 15, 520, 15, 521, 14, 521, 14, 521, 14, 522, 13, 522, 13, 523, 12, 523, 12, 523, 12, 524, 11, 524, 11, 525, 10, 525, 10, 525, 10, 526, 9, 526, 9, 527, 8, 527, 8, 527, 8, 528, 7, 528, 7, 529, 6, 529, 6, 529, 6, 530, 5, 530, 5, 531, 4, 531, 4, 531, 4, 532, 3, 532, 3, 533, 2, 533, 2, 533, 2, 534, 1, 473, 11, 50, 1, 474, 23, 513, 35, 500, 47, 489, 59, 476, 59, 477, 58, 477, 58, 478, 57, 478, 57, 479, 56, 480, 55, 480, 55, 481, 54, 481, 54, 482, 53, 482, 53, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 483, 52, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 482, 53, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 481, 54, 479, 56" left="0" top="151" width="535" height="329" z_order="0" id="14">
+      <attribute name="Shape">Normal Distribution</attribute>
+      <attribute name="Scarp">Base</attribute>
+      <relationship with="8">Behind</relationship>
+      <relationship with="7">Behind</relationship>
+      <relationship with="10">Contains</relationship>
+      <relationship with="11">Contains</relationship>
+      <relationship with="12">Contains</relationship>
+      <relationship with="4">Consists of</relationship>
+      <relationship with="5">Consists of</relationship>
+      <relationship with="6">Consists of</relationship>
+      <relationship with="4">Stabilized by</relationship>
+      <relationship with="5">Stabilized by</relationship>
+    </mask>
+  </image>
+</annotations>
